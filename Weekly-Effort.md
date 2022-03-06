@@ -1,4 +1,4 @@
-** Week 1 Efforts
+### Week 1 Efforts
 
 - Researching git project control system on web [Manuals](https://git-scm.com/docs) : 30 minutes
 - Creating git and arranging repository: 15 minutes
