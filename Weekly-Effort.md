@@ -6,3 +6,4 @@
 - Research about Markdown language ( [cheatsheet of Markdown Syntax](https://www.markdownguide.org/cheat-sheet/) ): 15 minutes
 - Installing Python language on computer and installing an IDE for python : 20 minutes
 - Research of Wikidata, its API and testing API : 35 minutes
+- Documentation of Git Control System basic commands : 25 minutes
