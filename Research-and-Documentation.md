@@ -8,10 +8,59 @@ Progress on SWE 573 course, learning items, weekly work done, weekly efforts, pr
 
 Git control system is actually a project management system. Git tracks and records all the changes in a project and store the history of changes. Changes, decisions of changes, changes done by collaborators can be seen via Git control system. Therefore git is a useful tool for tracking projects' progress and recording their history. Since nothing is deleted in git system, it is easy to rewind some wrongly done project steps.
 
+Git can be obtained via [Git for all platforms](https://git-scm.com/)
 
+
+### Basic Commands
+
+**Initialization and Cloning**<br>
+
+In order to create a repository in git control system **git init** function command is used. **git clone** creates a copy of an existing repository. Clone of a repository involves every file in original repository. Also, creates a remote connection and calls it **origin** which refers the original repository.
+
+    git init <directory>  : Creates a new git repository or convert an existing one.
+    git clone <repo>      : Creates a clone of an existing repository. 
+    
+**Saving Changes**<br>
+
+**git add** and **commit** commands are the fundamental commands in the git control system. Changes in working directory is added via **git add** command. Add command specifies the updates that will be changed in the next commit. **git commit** command makes the changes in the repository and record the changes with a unique ID. This ID is combination of content, author, date, log, and previous commitment.
+
+    git add <directory>       : Add a file as it looks now to your next commit
+    git commit -m <message>   : Commit your staged content as a new commit snapshot
+    
+**Branching**<br>
+
+**Branch** is a seperate version of a main repository. Branches allow developers to work on different parts of the project and allow them to not affect the main branch while working on a specific part. After work is done on a specific part of the project, branch that is being working on can be merged with the main branch. **git merge** command is used for merging a new branch to main branch. In Git repository, there may be exist more than one branches and **git checkout** command is used for navigatimg between them.
+
+    git branch                          : List all of the branches in your repo. 
+    git branch <branch name>            : Add a <branch> argument to create a new branch with the name <branch name>.
+    git checkout -b <branch name>       : Create and check out a new branch named <branch name>. 
+    git checkout <branch name>          : Checkout an existing branch named <branch name>.
+    git merge <branch name>             : Merge <branch name> into the current branch.
+    
 
 
 *****
 
 
-## Perform API test for wikidata
+## Wikidata and Wikidata API
+
+**Wikidata**
+
+Wikidata is an open source database which can be used by humans or machines. Wikidata data is maintained by editors and language options are very widely.  Wikidata records also databases' sources and connections. Anyone can be used Wikidata in their applications. 
+
+Table below is taken from [Wioluşmakkidata introduction page](https://www.wikidata.org/wiki/Wikidata:Introduction). Wikidata repository is formed with **items** that has detailed characteristics, **property** and **value**. The table below shows the structure of an item in Wikidata. 
+
+|Item	|Property	|Value|
+|----------- 	|----------- 	|----------- |
+|Q42	|P69	|Q691283|
+|Douglas Adams	|educated at	|St John's College|
+
+**Wikidata API**
+
+
+## Resources
+[github cheat sheet](https://education.github.com/git-cheat-sheet-education.pdf)<br>
+[git tutorial](https://www.atlassian.com/git/tutorials/syncing)<br>
+[Git For Ages 4 And Up](https://www.youtube.com/watch?v=1ffBJ4sVUb4)<br>
+[Wikidata](https://www.wikidata.org/wiki/Wikidata:Main_Page)<br>
+[Wikidata Introduction](https://www.wikidata.org/wiki/Wikidata:Introduction)<br>
