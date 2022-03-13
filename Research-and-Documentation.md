@@ -70,7 +70,7 @@ Table below is taken from [Wioluşmakkidata introduction page](https://www.wikid
 Django _**model**_ is an _**object**_ basicly. It is a special kind for django library and saved in _**database**_<br>
 Objects are defined as _**class**_ word while functions are defined as _**def**_.
 
-    class Post(models.Model): – this line defines our model (it is an object).
+    class Post(models.Model): this line defines model (it is an object).
 _**class**_ is a special keyword that indicates that defines an object.<br>
 _**models.Model**_ indicates a Django Model, so Django knows that it should be saved in the database.
 
