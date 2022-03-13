@@ -67,17 +67,20 @@ Table below is taken from [Wioluşmakkidata introduction page](https://www.wikid
 
 **Django objects**
 
-Django **model** is an **object** basicly. It is a special kind for django library and saved in **database**
-Objects are defined as **class** word while functions are defined as **def**.
+Django _**model**_ is an _**object**_ basicly. It is a special kind for django library and saved in _**database**_<br>
+Objects are defined as _**class**_ word while functions are defined as _**def**_.
 
     class Post(models.Model): – this line defines our model (it is an object).
-**class** is a special keyword that indicates that defines an object.
-**models.Model** indicates a Django Model, so Django knows that it should be saved in the database.
+_**class**_ is a special keyword that indicates that defines an object.<br>
+_**models.Model**_ indicates a Django Model, so Django knows that it should be saved in the database.
 
     models.CharField     : text with a limited number of characters
     models.TextField     : text without a limit
     models.DateTimeField : date and time
     models.ForeignKey    : link to another model
+
+    python manage.py makemigrations blog
+    python manage.py migrate blog
 
 ## Resources
 [github cheat sheet](https://education.github.com/git-cheat-sheet-education.pdf)<br>
