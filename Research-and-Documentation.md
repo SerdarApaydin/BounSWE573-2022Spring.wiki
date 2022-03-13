@@ -9,7 +9,7 @@ Git control system is actually a project management system. Git tracks and recor
 Git can be obtained via [Git for all platforms](https://git-scm.com/)
 
 
-### Basic Commands
+**Basic Commands**<br>
 
 **Initialization and Cloning**<br>
 
@@ -54,6 +54,10 @@ Table below is taken from [Wioluşmakkidata introduction page](https://www.wikid
 |Douglas Adams	|educated at	|St John's College|
 
 **Wikidata API**
+
+## Python and Django
+
+    c:/Users/Serda/Desktop/project/myvenv/Scripts/activate.bat
 
 
 ## Resources
