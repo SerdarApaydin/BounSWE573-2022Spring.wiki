@@ -82,6 +82,11 @@ _**models.Model**_ indicates a Django Model, so Django knows that it should be s
     python manage.py makemigrations blog
     python manage.py migrate blog
 
+**Django Admin**
+
+Creating a super user
+    python manage.py createsuperuser
+
 ## Resources
 [github cheat sheet](https://education.github.com/git-cheat-sheet-education.pdf)<br>
 [git tutorial](https://www.atlassian.com/git/tutorials/syncing)<br>
