@@ -57,8 +57,27 @@ Table below is taken from [Wioluşmakkidata introduction page](https://www.wikid
 
 ## Python and Django
 
-    c:/Users/Serda/Desktop/project/myvenv/Scripts/activate.bat
+    
+    python3 -m venv tutorial-env                                            : creating a virtual environment
+    c:\...\project\myvenv\Scripts\activate.bat                              : activating the virtual environment
+    (myvenv) C:\Users\...\project> django-admin.exe startproject mysite .   : creating a django project
+    (myvenv) C:\Users\...\project> python manage.py runserver               : running site at server
+    (myvenv) C:\Users\...\project> python manage.py startapp blog           : creating an application
+    
 
+**Django objects**
+
+Django **model** is an **object** basicly. It is a special kind for django library and saved in **database**
+Objects are defined as **class** word while functions are defined as **def**.
+
+    class Post(models.Model): – this line defines our model (it is an object).
+**class** is a special keyword that indicates that defines an object.
+**models.Model** indicates a Django Model, so Django knows that it should be saved in the database.
+
+    models.CharField     : text with a limited number of characters
+    models.TextField     : text without a limit
+    models.DateTimeField : date and time
+    models.ForeignKey    : link to another model
 
 ## Resources
 [github cheat sheet](https://education.github.com/git-cheat-sheet-education.pdf)<br>
