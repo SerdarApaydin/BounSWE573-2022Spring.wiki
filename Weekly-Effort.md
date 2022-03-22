@@ -19,11 +19,18 @@
 - Django URLs : 60 minutes
 - Query Sets : 120 minutes
 - Django templates : 45 minutes
-- CSS : 60 mins
+- CSS : 60 minutes
 - HTML : 80 minutes
-- Django Forms : 40 mins
-- Changing SQLite database to MySQL database : 25 mins
-- Deploying local MySQL database to Pythonanywhere.com (unsuccessful) : 200 mins
-- Creating a new MySQL database on Pythonanywhere.com and deploying it : 20 mins
+- Django Forms : 40 minutes
+- Changing SQLite database to MySQL database : 25 minutes
+- Deploying local MySQL database to Pythonanywhere.com (unsuccessful) : 200 minutes
+- Creating a new MySQL database on Pythonanywhere.com and deploying it : 20 minutes
+
+### Week 3 Efforts
+
+- Preliminary Requirement Elicitation : 30 minutes
+- Research for interview questions : 50 minutes
+- Preparation of interview questions : 25 minutes
+
 
 
