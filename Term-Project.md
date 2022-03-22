@@ -12,6 +12,14 @@
 
 ## Elicitation Questions
 
-* In which platforms users can be able to use web application ?
-* Do users have a account profiles ?
-* 
+* In which platforms users can be able to use web application?
+* Who is the target audiance?
+* Will there be a searching bar for users who are willing to learn a specific topic?
+* Will there be tags to categorize learning spaces?
+* Will users have an account profiles?
+* Which languages will be supported by the application?
+* Will there be an internal communication system?
+* Will there be a dashboard to track process of course?
+* Do you prefer a specific web service to run application?
+* Will there be a rating system for learning systems?
+* Will there be a rating system for user profiles?
