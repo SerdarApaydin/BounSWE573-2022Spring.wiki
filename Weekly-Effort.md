@@ -9,3 +9,21 @@
 - Documentation of Git Control System basic commands : 25 minutes
 
 ### Week 2 Efforts
+
+- Python, Django, Visual Studio installation : 10 minutes
+- Creating a Django project and setting up basic features of website : 20 minutes
+- Getting used to Windows command line interface and commands : 30 minutes
+- Django database and Django models setup : 30 minutes
+- Django admin page setup : 30 minutes
+- First Deployment of website to pythonanywhere.com : 60 minutes
+- Django URLs : 60 minutes
+- Query Sets : 120 minutes
+- Django templates : 45 minutes
+- CSS : 60 mins
+- HTML : 80 minutes
+- Django Forms : 40 mins
+- Changing SQLite database to MySQL database : 25 mins
+- Deploying local MySQL database to Pythonanywhere.com (unsuccessful) : 200 mins
+- Creating a new MySQL database on Pythonanywhere.com and deploying it : 20 mins
+
+
