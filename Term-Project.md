@@ -23,3 +23,5 @@
 * Do you prefer a specific web service to run application?
 * Will there be a rating system for learning systems?
 * Will there be a rating system for user profiles?
+* Will there be a filtering system for courses?
+* Will there be a private messaging system between users?
