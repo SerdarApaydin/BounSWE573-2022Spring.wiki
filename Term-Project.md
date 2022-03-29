@@ -25,3 +25,27 @@
 * Will there be a rating system for user profiles?
 * Will there be a filtering system for courses?
 * Will there be a private messaging system between users?
+
+## Requirements
+
+### User account
+
+* Users shall register to application.
+* Registration shall require an user name, e-mail address and password.
+* Users shall login to use application.
+* Login shall require user name or e-mail address with correct password.
+* User shall be able to sign out.
+* User accounts shall have profile page.
+* Profile page shall have info section.
+* User accounts shall have avatar option.
+
+
+* Users shall be able create a learning space.
+* Learning space shall have 
+* Users shall be able to join a learning space.
+* Joining learning space shall be free of charge.
+* Creaters shall control which other user can join their learning space.
+* Creaters shall control posting authoritization of their learning space.
+* Creaters shall be able to post videos on their learning space.
+* Creaters shall be able to post slide presentations on their learning space.
+* Users participating in a learning space shall have a communication channel between them.
