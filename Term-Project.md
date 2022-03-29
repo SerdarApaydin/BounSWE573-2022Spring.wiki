@@ -74,3 +74,9 @@
 * Search algorithm shall have semantic learning algorithm.
 * Semantic learning algorithm shall be able to find and suggest related learning spaces that have semantic relation with the word searched for.
 
+## Mockup Designs
+
+### Registration Page
+
+![image](https://user-images.githubusercontent.com/100719207/160635796-632884ac-d608-4b58-ad3e-2c39be6991c3.png)
+
