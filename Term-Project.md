@@ -39,6 +39,7 @@
 * Profile page shall have info section.
 * User accounts shall have avatar option.
 
+###Learning Space
 
 * Users shall be able create a learning space.
 * Learning space shall have 
