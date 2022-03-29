@@ -78,5 +78,15 @@
 
 ### Registration Page
 
-![image](https://user-images.githubusercontent.com/100719207/160635796-632884ac-d608-4b58-ad3e-2c39be6991c3.png)
+![Registration](https://user-images.githubusercontent.com/100719207/160636276-c2c9ff2a-1c2d-4a2e-8b32-c77b96e8f8e2.png)
+
+### Sign In Page
+
+![image](https://user-images.githubusercontent.com/100719207/160640233-48f08d25-f6ff-4eaa-92b8-497373f49fc0.png)
+
+### Home Page
+
+![image](https://user-images.githubusercontent.com/100719207/160648340-e8d76b1f-4baa-4b81-bd8b-efd86912f425.png)
+
+
 
