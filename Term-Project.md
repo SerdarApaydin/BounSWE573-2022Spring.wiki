@@ -28,7 +28,7 @@
 
 ## Requirements
 
-### User account
+**User account**
 
 * Users shall register to application.
 * Registration shall require an user name, e-mail address and password.
@@ -41,7 +41,7 @@
 * Badges defined in a learning space shall be shown in profile page.
 * User accounts shall have avatar selection option.
 
-### Learning Space
+**Learning Space**
 
 * Users shall be able create a learning space.
 * Learning space shall have 
@@ -66,7 +66,7 @@
 * Pictures shall be shareable in learning space.
 * Users shall be able to post in learning space.
 
-### Searching and categorizing learning space
+**Searching and categorizing learning space**
 
 * Learning space shall have categorization labels.
 * There shall be a search bar for finding learning spaces.
@@ -76,20 +76,41 @@
 
 ## Mockup Designs
 
-### Registration Page
+**Registration Page**
 
 ![Registration](https://user-images.githubusercontent.com/100719207/160636276-c2c9ff2a-1c2d-4a2e-8b32-c77b96e8f8e2.png)
 
-### Sign In Page
+**Sign In Page**
 
 ![image](https://user-images.githubusercontent.com/100719207/160640233-48f08d25-f6ff-4eaa-92b8-497373f49fc0.png)
 
-### Home Page
+**Home Page**
 
-![image](https://user-images.githubusercontent.com/100719207/160648340-e8d76b1f-4baa-4b81-bd8b-efd86912f425.png)
+![image](https://user-images.githubusercontent.com/100719207/161822437-ce7753d0-cc8e-493c-bee0-bf2eeb8364ea.png)
 
-### Learning Space
+**Learning Space**
 
-![image](https://user-images.githubusercontent.com/100719207/160655010-29e30633-6890-490b-9fc5-439938d236dd.png)
+![image](https://user-images.githubusercontent.com/100719207/161822480-01026fa7-a2b7-4c62-a6bb-55c560f17495.png)
+
+##UML Diagrams
+
+**Use Case Diagrams**
+
+![image](https://user-images.githubusercontent.com/100719207/161822834-a9f3712e-e681-4fa9-8b4a-844f4f9c4649.png)
+![image](https://user-images.githubusercontent.com/100719207/161822845-e8d3d58c-9393-4a6e-a70e-d51d02c244a2.png)
+![image](https://user-images.githubusercontent.com/100719207/161822880-4746ebc5-550c-44ce-9fb7-6e1ceeb75997.png)
+![image](https://user-images.githubusercontent.com/100719207/161822891-c8d9d091-665c-4b62-8b1b-dd64b32dffae.png)
+
+**Class Diagram**
+
+![image](https://user-images.githubusercontent.com/100719207/161823004-df942f4c-072f-4e02-a9ee-9bcd4ce2b8a7.png)
+
+**Sequence Diagrams**
+
+![image](https://user-images.githubusercontent.com/100719207/161823051-cae2179e-5caf-4b4d-aa0d-bc527ffd3f4d.png)
+![image](https://user-images.githubusercontent.com/100719207/161823062-5e78e300-e6b4-4d41-95b5-2e17df04e3f5.png)
+![image](https://user-images.githubusercontent.com/100719207/161823076-d85db038-e0e4-492d-857f-3fb43c7afba0.png)
+![image](https://user-images.githubusercontent.com/100719207/161823089-aa7674b1-1d6f-4050-a6f5-831ee52dd8f8.png)
+
 
 
