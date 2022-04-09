@@ -87,6 +87,33 @@ _**models.Model**_ indicates a Django Model, so Django knows that it should be s
 Creating a super user
     python manage.py createsuperuser
 
+## Docker
+
+Download and Install: https://docs.docker.com/desktop/windows/install/
+
+Manual Installation of WSL2: https://docs.microsoft.com/en-us/windows/wsl/install-manual
+
+![image](https://user-images.githubusercontent.com/100719207/162576980-6f5c6c77-c0cd-46aa-a1e7-a345069ce24c.png)
+
+**Main Commands**
+
+Docker command source: https://docs.docker.com/engine/reference/run/
+
+* docker ps : list running containers
+* docker run : starts new container with a command
+* docker stop <Container ID>: stops the container with id
+* docker start <Container ID>: starts stopped container with id
+* docker ps -a : list running and stopped containers (like history of docker containers)
+* docker pull <image name>: download and install image with a command
+* docker run -p6000:6379 <image name> : binds a host port to container port (First host port, second container port)
+* docker images : show locally installed images
+* --name <name> : can give container name
+
+**Debugging session**
+
+* docker logs <Container ID>: logs of container
+* docker exec -it <container id> /bin/bash : create a new Bash session in the container 
+
 ## Resources
 [github cheat sheet](https://education.github.com/git-cheat-sheet-education.pdf)<br>
 [git tutorial](https://www.atlassian.com/git/tutorials/syncing)<br>
