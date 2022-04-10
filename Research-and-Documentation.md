@@ -114,6 +114,15 @@ Docker command source: https://docs.docker.com/engine/reference/run/
 * docker logs <Container ID>: logs of container
 * docker exec -it <container id> /bin/bash : create a new Bash session in the container 
 
+**Other commands**
+
+
+**Docker-compose**
+
+* docker-compose build
+
+
+
 ## Resources
 [github cheat sheet](https://education.github.com/git-cheat-sheet-education.pdf)<br>
 [git tutorial](https://www.atlassian.com/git/tutorials/syncing)<br>
