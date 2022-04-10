@@ -116,10 +116,14 @@ Docker command source: https://docs.docker.com/engine/reference/run/
 
 **Other commands**
 
+* docker build --tag django-project .
+* docker run -p 8000:8000 django-project 
 
 **Docker-compose**
 
 * docker-compose build
+* docker-compose run -rm app django-admin startproject <projectname> . : creates a django project in docker container
+* docker-compose up : start container
 
 
 
