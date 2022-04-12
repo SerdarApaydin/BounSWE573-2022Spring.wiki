@@ -92,7 +92,7 @@
 
 ![image](https://user-images.githubusercontent.com/100719207/161822480-01026fa7-a2b7-4c62-a6bb-55c560f17495.png)
 
-##UML Diagrams
+## UML Diagrams
 
 **Use Case Diagrams**
 
